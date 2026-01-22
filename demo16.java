@@ -1,0 +1,18 @@
+package Nithin;
+import java.util.scanner;
+public class demo16 {
+
+	public static void main(String[] args) {
+		static void print(int i) {
+			if(i>100)return;
+			System.out.println(i);
+			print(i+1);
+			
+		}
+		public static void main(String[]args) {print(1);}
+		
+		
+
+	}
+}
+
